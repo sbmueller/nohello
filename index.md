@@ -63,6 +63,8 @@ the recipient is near a device, then will immediately follow up with a call.
 Don't do that either.  If someone is able and willing to answer a chat message,
 it does not mean that they are also available for a voice or video call.
 
+![Focus - a comic about context switching](assets/context-switching.webp)
+
 Instead of sending a call probe, or asking "hey, do you have time for a call?"
 (which is better but not great), you can try something like this:
 
